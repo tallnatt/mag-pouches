@@ -1,48 +1,32 @@
-# Grand Power Stribog SP10A3 (10mm) Magazine Pouch
+# 3D-Printable Competition Magazine Pouches (DAA Lynx Mount)
 
-3D-printable magazine pouch for the **Grand Power Stribog SP10A3 10mm** (UMP-pattern straight polymer magazines; also fits SP45A3 and HK UMP .40 / .45 straight magazines), featuring an integrated **Double-Alpha (DAA) Lynx** belt link mount for quick competition swaps.
+Parametric `build123d` CAD designs for 3D-printable OWB competition magazine pouches featuring an integrated **Double-Alpha (DAA) Lynx** belt link mount, an XY-plane C-hoop flexure spring with dual adjustable tension bosses, anti-friction retention ribs, and zero-overhang upright printability.
 
-## Files
-- [`stribog_sp10a3_mag_pouch.3mf`](stribog_sp10a3_mag_pouch.3mf) — Ready-to-slice 3MF mesh (millimeters, watertight manifold)
-- [`stribog_sp10a3_mag_pouch.step`](stribog_sp10a3_mag_pouch.step) — Editable B-Rep STEP CAD model
-- [`generate_sp10a3_pouch.py`](generate_sp10a3_pouch.py) — Parametric `build123d` CAD generator script
+## Available Pouches
 
-## Design Features
-- **Magazine Fit:** `42.2 × 30.2 mm` internal cavity with `0.45 mm` anti-friction guide ribs (`29.3 mm` rib-to-rib span), `108 mm` upright height, flared top funnel, outer finger-grab scallop, and a `26 × 14 mm` bottom drain / cartridge-relief slot.
-- **XY-Plane C-Hoop Flexure + M4 Tension Clamp:** Full-height `4.0 mm` front spine split with an L-shaped floor relief channel and dual M4 clamp bosses (counterbored for socket-head cap screws with captured M4 hex nut pockets).
-- **Integrated DAA Lynx Belt Link Mount:**
-  - Replaces one standard DAA Lynx link directly (`33.0 mm` pin-to-pin pitch, `38.7 mm` tall, `7.0 mm` thick, `Ø 3.15 mm` pin holes for `3.0 mm` DAA roll pins or `M3` quick-pins).
-  - `4.5 mm` standoff neck allows adjacent Lynx links to articulate freely without hitting the pouch body.
-  - Recessed `20 × 32 × 1.2 mm` pocket on the body-facing surface for adhesive-backed hook Velcro to engage the inner belt.
+| Platform | Folder | Compatible Magazines | Internal Cavity | Weight (PETG) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Grand Power Stribog SP10A3 (10mm)** | [`stribog-sp10a3/`](stribog-sp10a3/README.md) | Stribog SP10A3 (10mm), SP45A3 (.45), HK UMP .40 / .45 straight polymer mags | `42.2 × 30.2 × 108 mm` | ~75 g |
+| **HK MP5 (9×19mm)** | [`hk-mp5/`](hk-mp5/README.md) | Standard HK MP5 30rd & 15rd curved steel/polymer (HK, MKE, KCI, POF) & straight MP5 9mm mags | `37.8 × 23.6 × 100 mm` | ~63 g |
+
+## Shared Architecture
+- **XY-Plane C-Hoop Flexure:** Full-height `4.0 mm` front spine split with an L-shaped floor relief channel so filament perimeters flex along their strongest axis without layer delamination.
+- **Integrated DAA Lynx Belt Link Mount:** Direct drop-in replacement for one standard DAA Lynx link (`33.0 mm` pin-to-pin pitch, `38.7 mm` tall, `7.0 mm` thick, `Ø 3.15 mm` pin holes for `3.0 mm` DAA roll pins or `M3` quick-pins) with a `4.5 mm` standoff neck and a recessed `20 × 32 × 1.2 mm` hook Velcro pocket.
 - **Multi-Pouch Spacing:** Use **1 Lynx link** between pouches (`19.2 mm` curved gap on a 42" belt) for compact carry, or **2 Lynx links** (`51.1 mm` gap) for maximum reload finger clearance.
 
+## Recommended Retention Hardware (Nuts & Bolts)
+
+Each pouch uses **2 screw + nut sets** through the dual front clamp bosses (`20.0 mm` total span, `Ø 4.4 mm` through-hole, `Ø 7.8 × 3.5 mm` outer counterbore, `7.35 mm` across-flats × `3.5 mm` deep inner captured hex nut pocket):
+
+| Option | Bolt Size | Nut Size | Notes |
+| :--- | :--- | :--- | :--- |
+| **Metric (Recommended)** | **2× `M4 × 16 mm` or `M4 × 18 mm` Socket Head Cap Screws (SHCS)** (DIN 912) | **2× `M4` Hex Nuts** (DIN 934, `7.0 mm` AF, `3.2 mm` thick) | Drops directly into the captured hex pockets; `16 mm` sits flush at medium/firm tension, `18 mm` gives extra thread margin for lighter tension. |
+| **Metric Locknut** | **2× `M4 × 18 mm` or `M4 × 20 mm` SHCS** | **2× `M4` Nyloc Locknuts** (DIN 985, `5.0 mm` thick) | Prevents backing out under recoil/movement; nut protrudes ~`1.5 mm` past the inner boss face (still clears the belt). |
+| **Imperial Alternative** | **2× `#8-32 × 5/8"` or `3/4"` SHCS** | **2× `#8-32` Hex Nuts** + thin washer | Fits the `Ø 4.4 mm` bore (`#8-32` is `4.17 mm`), though standard `11/32"` (`8.73 mm`) imperial nuts are wider than the `7.35 mm` M4 hex pocket and sit outside the boss face. |
+| **Tool-Free / Passive** | `1/8"` (`3.2 mm`) elastic shock cord or none | — | Loop shock cord through the `4.4 mm` bores and knot, or print as-is for light passive friction retention. |
+
 ## Recommended Print Settings
-- **Material:** ASA, ABS, PETG, or PETG-CF (avoid standard PLA for outdoor/hot-car use)
+- **Material:** ASA, ABS, PETG, or PETG-CF (avoid standard PLA for outdoor or hot-car use)
 - **Orientation:** Upright (`Z = 0` on build plate)
 - **Supports:** Touching build plate / tree supports under the small protruding Lynx clevis hinge ears only
-- **Walls / Infill:** 4–5 perimeters (`0.4 mm` nozzle), 25–30% gyroid infill, `0.20 mm` layer height (~75 g filament)
-
-## Previews
-![Standalone Pouch](images/pouch_standalone.png)
-![Pouch with 20rd SP10A3 Magazine](images/pouch_with_magazine.png)
-![IDPA 42-inch Lynx Belt Fit Simulation](images/idpa_lynx_simulation.png)
-
----
-
-# HK MP5 (9mm) Magazine Pouch
-
-3D-printable magazine pouch duplicating the SP10A3 pouch architecture for **standard HK MP5 9×19mm magazines** (30rd & 15rd curved steel/polymer, MKE, KCI, POF, and straight MP5 9mm magazines), with the same integrated **Double-Alpha (DAA) Lynx** belt link mount.
-
-## Files
-- [`mp5_mag_pouch.3mf`](mp5_mag_pouch.3mf) — Ready-to-slice 3MF mesh (millimeters, watertight manifold)
-- [`mp5_mag_pouch.step`](mp5_mag_pouch.step) — Editable B-Rep STEP CAD model
-- [`generate_mp5_pouch.py`](generate_mp5_pouch.py) — Parametric `build123d` CAD generator script
-
-## Design Differences for MP5 9mm
-- **Magazine Fit:** `37.8 × 23.6 mm` internal cavity (`2.2 mm` corner radius) with `0.45 mm` anti-friction guide ribs (`22.7 mm` rib-to-rib span), `100 mm` upright height, flared top funnel, outer finger-grab scallop, and a `22 × 12 mm` bottom drain / cartridge-relief slot. Front-to-back `37.8 mm` clearance accommodates the standard 30rd MP5 curve (~1.6 mm sagitta over 95 mm) in either bullets-forward or bullets-rearward orientation.
-- **Retention & Mount:** Identical XY-plane C-hoop flexure split (`4.0 mm` gap) with L-shaped floor relief, dual M4 clamp bosses (`Z = 28 mm, 70 mm`), and integrated DAA Lynx belt link mount (`33.0 mm` pin-to-pin, `38.7 mm` tall, `7.0 mm` thick, `Ø 3.15 mm` pin holes, `20 × 32 × 1.2 mm` Velcro recess).
-- **Weight:** ~63 g filament (4 walls, 25% infill).
-
-## Preview
-![MP5 Standalone Pouch](images/mp5_pouch_standalone.png)
-
+- **Walls / Infill:** 4–5 perimeters (`0.4 mm` nozzle), 25–30% gyroid infill, `0.20 mm` layer height
