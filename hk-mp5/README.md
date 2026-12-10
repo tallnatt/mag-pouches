@@ -9,6 +9,7 @@
 - [`mp5_pouch_with_mag.step`](mp5_pouch_with_mag.step) — Assembly STEP CAD model with 30rd curved magazine
 - [`generate_mp5_pouch.py`](generate_mp5_pouch.py) — Parametric `build123d` CAD generator script
 - [`generate_mp5_with_mag.py`](generate_mp5_with_mag.py) — Assembly & render generator script
+- [`generate_mp5_idpa_simulation.py`](generate_mp5_idpa_simulation.py) — IDPA 42" DAA Lynx belt fit simulation script
 
 ## Design Features
 - **Magazine Fit:** `37.8 × 23.6 mm` internal cavity (`2.2 mm` corner radius) with `0.45 mm` anti-friction guide ribs (`22.7 mm` rib-to-rib clamping span), `100 mm` upright height, flared top funnel, outer finger-grab scallop, and a `22 × 12 mm` bottom drain / cartridge-relief slot. The `37.8 mm` front-to-back clearance accommodates the standard 30rd curved MP5 magazine (~`1.6 mm` sagitta over `95 mm`) in either bullets-forward or bullets-rearward orientation.
@@ -33,3 +34,4 @@ To secure the magazine and adjust draw tension via the dual front clamp bosses (
 ## Previews
 ![HK MP5 Standalone Pouch](images/mp5_pouch_standalone.png)
 ![HK MP5 Pouch with 30rd Curved Magazine](images/mp5_pouch_with_magazine.png)
+![IDPA 42-inch Lynx Belt Fit Simulation](images/mp5_idpa_lynx_simulation.png)

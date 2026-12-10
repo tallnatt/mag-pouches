@@ -57,8 +57,8 @@ def build_mp5_30rd_mag():
     theta_max = arc_len / R_curve  # ~0.3118 rad (~17.9 deg)
 
     # Position arc so that within the pouch (Z in [5.5, 100]), X stays centered
-    # inside cav_x = 37.8 mm ([-18.9, +18.9])
-    xc = R_curve - 0.8
+    # inside cav_x = 37.8 mm ([-18.9, +18.9]), curving toward the BACK (-X) as Z rises
+    xc = -R_curve + 0.8
     zc = 52.0
 
     z_bot = 5.5
@@ -68,9 +68,9 @@ def build_mp5_30rd_mag():
     a_top = math.asin((z_top - zc) / R_curve)
 
     def mag_plane(a, x_off=0.0):
-        px = xc + x_off - R_curve * math.cos(a)
+        px = xc + x_off + R_curve * math.cos(a)
         pz = zc + R_curve * math.sin(a)
-        tx = math.sin(a)
+        tx = -math.sin(a)
         tz = math.cos(a)
         return Plane(
             origin=(px, 0.0, pz),
