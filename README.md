@@ -26,3 +26,23 @@
 ![Standalone Pouch](images/pouch_standalone.png)
 ![Pouch with 20rd SP10A3 Magazine](images/pouch_with_magazine.png)
 ![IDPA 42-inch Lynx Belt Fit Simulation](images/idpa_lynx_simulation.png)
+
+---
+
+# HK MP5 (9mm) Magazine Pouch
+
+3D-printable magazine pouch duplicating the SP10A3 pouch architecture for **standard HK MP5 9×19mm magazines** (30rd & 15rd curved steel/polymer, MKE, KCI, POF, and straight MP5 9mm magazines), with the same integrated **Double-Alpha (DAA) Lynx** belt link mount.
+
+## Files
+- [`mp5_mag_pouch.3mf`](mp5_mag_pouch.3mf) — Ready-to-slice 3MF mesh (millimeters, watertight manifold)
+- [`mp5_mag_pouch.step`](mp5_mag_pouch.step) — Editable B-Rep STEP CAD model
+- [`generate_mp5_pouch.py`](generate_mp5_pouch.py) — Parametric `build123d` CAD generator script
+
+## Design Differences for MP5 9mm
+- **Magazine Fit:** `37.8 × 23.6 mm` internal cavity (`2.2 mm` corner radius) with `0.45 mm` anti-friction guide ribs (`22.7 mm` rib-to-rib span), `100 mm` upright height, flared top funnel, outer finger-grab scallop, and a `22 × 12 mm` bottom drain / cartridge-relief slot. Front-to-back `37.8 mm` clearance accommodates the standard 30rd MP5 curve (~1.6 mm sagitta over 95 mm) in either bullets-forward or bullets-rearward orientation.
+- **Retention & Mount:** Identical XY-plane C-hoop flexure split (`4.0 mm` gap) with L-shaped floor relief, dual M4 clamp bosses (`Z = 28 mm, 70 mm`), and integrated DAA Lynx belt link mount (`33.0 mm` pin-to-pin, `38.7 mm` tall, `7.0 mm` thick, `Ø 3.15 mm` pin holes, `20 × 32 × 1.2 mm` Velcro recess).
+- **Weight:** ~63 g filament (4 walls, 25% infill).
+
+## Preview
+![MP5 Standalone Pouch](images/mp5_pouch_standalone.png)
+
