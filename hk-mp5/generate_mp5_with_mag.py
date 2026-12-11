@@ -1,11 +1,9 @@
 #!/usr/bin/env python3
 """
-Generates a 3D assembly model (STEP + 3MF) and multi-view shaded render of the
-HK MP5 9mm Magazine Pouch with a standard 30-round curved HK MP5 magazine inserted.
+Generates a multi-view shaded render of the HK MP5 9mm Magazine Pouch with
+a standard 30-round curved HK MP5 magazine inserted.
 
-Outputs:
-  - mp5_pouch_with_mag.step
-  - mp5_pouch_with_mag.3mf
+Output:
   - images/mp5_pouch_with_magazine.png
 """
 
@@ -255,21 +253,6 @@ if __name__ == "__main__":
     print("Building pouch and 30rd curved HK MP5 magazine...")
     pouch = build_pouch()
     mag = build_mp5_30rd_mag()
-
-    pouch.label = "MP5_9mm_Mag_Pouch"
-    mag.label = "HK_MP5_30rd_Curved_Mag"
-
-    assembly = Compound(children=[pouch, mag])
-    assembly_step = os.path.join(out_dir, "mp5_pouch_with_mag.step")
-    assembly_3mf = os.path.join(out_dir, "mp5_pouch_with_mag.3mf")
-    export_step(assembly, assembly_step)
-    print(f"Exported assembly STEP: {assembly_step}")
-
-    mesher = Mesher(unit=Unit.MM)
-    mesher.add_shape(pouch)
-    mesher.add_shape(mag)
-    mesher.write(assembly_3mf)
-    print(f"Exported assembly 3MF:  {assembly_3mf}")
 
     pouch_stl = os.path.join(scratch_dir, "pouch.stl")
     mag_stl = os.path.join(scratch_dir, "mag.stl")

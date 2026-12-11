@@ -5,10 +5,8 @@
 ## Files
 - [`mp5_mag_pouch.3mf`](mp5_mag_pouch.3mf) — Ready-to-slice 3MF mesh (millimeters, watertight manifold)
 - [`mp5_mag_pouch.step`](mp5_mag_pouch.step) — Editable B-Rep STEP CAD model
-- [`mp5_pouch_with_mag.3mf`](mp5_pouch_with_mag.3mf) — Assembly 3MF showing a 30rd curved HK MP5 magazine seated in the pouch
-- [`mp5_pouch_with_mag.step`](mp5_pouch_with_mag.step) — Assembly STEP CAD model with 30rd curved magazine
 - [`generate_mp5_pouch.py`](generate_mp5_pouch.py) — Parametric `build123d` CAD generator script
-- [`generate_mp5_with_mag.py`](generate_mp5_with_mag.py) — Assembly & render generator script
+- [`generate_mp5_with_mag.py`](generate_mp5_with_mag.py) — Magazine-in-pouch render generator script
 - [`generate_mp5_idpa_simulation.py`](generate_mp5_idpa_simulation.py) — IDPA 42" DAA Lynx belt fit simulation script
 
 ## Design Features
